@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+  <defs>
+    <linearGradient id="s3" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#e8e2d9" />
+      <stop offset="100%" stop-color="#b0a69a" />
+    </linearGradient>
+  </defs>
+  <rect width="500" height="400" fill="url(#s3)" />
+</svg>
